@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\main\\source\\repos\\5 LAB OIPZ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90CCC82D-08E0-4970-89C4-4CF9598F344B}|5 LAB OIPZ\\5 LAB OIPZ.vcxproj|C:\\Users\\main\\source\\repos\\5 LAB OIPZ\\5 LAB OIPZ\\funcsolver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{90CCC82D-08E0-4970-89C4-4CF9598F344B}|5 LAB OIPZ\\5 LAB OIPZ.vcxproj|solutionrelative:5 LAB OIPZ\\funcsolver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\main\\source\\repos\\5 LAB OIPZ\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\main\\source\\repos\\5 LAB OIPZ\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\main\\source\\repos\\5 LAB OIPZ\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T13:45:09.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "funcsolver.cpp",
+              "DocumentMoniker": "C:\\Users\\main\\source\\repos\\5 LAB OIPZ\\5 LAB OIPZ\\funcsolver.cpp",
+              "RelativeDocumentMoniker": "5 LAB OIPZ\\funcsolver.cpp",
+              "ToolTip": "C:\\Users\\main\\source\\repos\\5 LAB OIPZ\\5 LAB OIPZ\\funcsolver.cpp",
+              "RelativeToolTip": "5 LAB OIPZ\\funcsolver.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T13:44:31.737Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
